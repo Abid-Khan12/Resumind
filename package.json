@@ -1,10 +1,19 @@
 {
-  "name": "resume-analyzer-api",
+  "name": "resumind",
   "version": "1.0.0",
-  "description": "",
-  "keywords": [],
-  "license": "ISC",
-  "author": "",
+  "description": "AI-powered resume analysis API — upload resumes, get ATS scores, skill matching, and improvement recommendations powered by LLMs.",
+  "keywords": [
+    "resume",
+    "ats",
+    "ai",
+    "analysis",
+    "skill-matching",
+    "api",
+    "express",
+    "mongodb"
+  ],
+  "license": "MIT",
+  "author": "Abid Khan",
   "type": "module",
   "main": "dist/server.js",
   "scripts": {
